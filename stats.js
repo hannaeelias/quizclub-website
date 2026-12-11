@@ -17,7 +17,7 @@ export function winnaar(lijst) {
   let w = lijst[0];
   for (let i = 0; i < lijst.length; i++) {
     let x = getTot(lijst[i]);
-    if (x > getTot(w)) {
+    if (x > getTot(w) || (x === getTot(w) && lijst[i].r2 > w.r2)) {
       w = lijst[i];
     }
   }
