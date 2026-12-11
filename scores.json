@@ -8,5 +8,5 @@
   { "naam": "Yusuf", "r1": 16, "r2": 18 },
   { "naam": "Emma", "r1": 9, "r2": 15 },
   { "naam": "Milan", "r1": 17, "r2": 18 },
-  { "naam": "Sara", "r1": 18, "r2": null }
+  { "naam": "Sara", "r1": 18, "r2": 0 }
 ]
